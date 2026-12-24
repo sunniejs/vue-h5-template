@@ -32,7 +32,7 @@
     "@nutui/nutui": "^4.3.13",
     "@tanstack/vue-query": "^5.107.1",
     "@varlet/ui": "^3.20.6",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "dompurify": "^3.4.17",
     "markdown-it": "^15.0.3",
     "pinia": "^3.0.4",
@@ -115,7 +115,7 @@
   ],
   "pnpm": {
     "overrides": {
-      "axios": "1.20.0",
+      "axios": "1.22.0",
       "brace-expansion@>=2 <3": "2.1.4",
       "brace-expansion@>=5 <6": "5.0.9",
       "defu": "6.1.5",
